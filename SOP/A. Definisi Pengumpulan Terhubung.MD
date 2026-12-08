@@ -1,0 +1,2 @@
+A. Definisi Pengumpulan Terhubung
+Waktu pengumpulan harus 1.5 jam lebih awal dari waktu keberangkatan eksternal. Waktu eksternal yang diambil merupakan waktu keberangkatan paling ideal yang dapat terhubung dengan jadwal keberangkatan transit selanjutnya (Jika rutenya lebih dari 3 GW, maka yang dilihat hanya sampai GW ke 3) atau sampai jam cutoff penyebaran GW tujuan (Jika rutenya hanya 2 GW). 
