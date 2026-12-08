@@ -1,7 +1,8 @@
 streamlit
 google-genai
-pandas
-openpyxl
+pypdf
 python-docx
+openpyxl
+pandas
 python-pptx
 pillow
