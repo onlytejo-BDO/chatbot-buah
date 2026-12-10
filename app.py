@@ -46,7 +46,19 @@ MAKS_SISI_GAMBAR = 1568
 JUMLAH_RIWAYAT = 12
 TIPE_BERKAS = ["png", "jpg", "jpeg", "webp", "pdf", "xlsx", "csv", "docx", "pptx", "txt", "md"]
 
-FOLDER_SOP = Path(__file__).parent / "sop"
+def _cari_folder_sop():
+    """Cari folder SOP tanpa peduli huruf besar/kecil (mis. 'SOP' atau 'Sop' di GitHub)."""
+    dasar = Path(__file__).parent
+    try:
+        for p in dasar.iterdir():
+            if p.is_dir() and p.name.lower() == "sop":
+                return p
+    except OSError:
+        pass
+    return dasar / "sop"
+
+
+FOLDER_SOP = _cari_folder_sop()
 BATAS_SOP_TEKS = 90_000          # teks SOP dikirim utuh bila total di bawah ini; selain itu dipilih yang relevan
 
 FOKUS = {
